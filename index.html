@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ECO Shop | Sustainable Living</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <a class="logo" href="#"><span class="leaf"><i class="fa-solid fa-leaf"></i></span><span>ECO<small>Shop</small></span></a>
+      <form class="search" id="searchForm">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input id="searchInput" type="search" placeholder="Search here..." aria-label="Search products">
+      </form>
+      <div class="header-actions">
+        <button aria-label="Account"><i class="fa-regular fa-user"></i></button>
+        <button aria-label="Shopping bag" class="bag"><i class="fa-solid fa-bag-shopping"></i><span id="cartCount">0</span></button>
+      </div>
+    </div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#products">NEW!</a><a href="#categories">Clothing</a><a href="#categories">Bath</a>
+      <a href="#categories">Bedding</a><a href="#categories">Home Goods</a><a href="#categories">Furniture</a>
+      <a href="#products">Footwear</a><a href="#categories">Accesories</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Healthy cutlery,<br>healthy body</h1>
+        <p>Upgrade your dining experience and<br class="desktop-break"> begin your path to a healthy you right now.</p>
+        <a class="learn-btn" href="#products">Learn More</a>
+      </div>
+      <div class="hero-photo"><img src="images/hero-cutlery.jpg" alt="Reusable eco-friendly takeaway cutlery and cup"></div>
+    </section>
+
+    <section class="categories-section" id="categories">
+      <h2>Category<br>for<br>you</h2>
+      <div class="category-list">
+        <a class="category-card" href="#products"><img src="images/clothing.jpg" alt="Clothing"><span>Clothing</span></a>
+        <a class="category-card" href="#products"><img src="images/home-goods.webp" alt="Reusable home goods"><span>Home Goods</span></a>
+        <a class="category-card" href="#products"><img src="images/bedding.jpg" alt="Soft bedding"><span>Bedding</span></a>
+        <a class="category-card" href="#products"><img src="images/furniture.webp" alt="Natural wood furniture"><span>Furniture</span></a>
+        <a class="category-card" href="#products"><img src="images/accessories.jpg" alt="Accessories"><span>Accesories</span></a>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading">
+        <h2>Our Most Wanted Products</h2>
+        <p>Good for environment, good for you</p>
+      </div>
+      <div class="product-list" id="productList">
+        <article class="product-card" data-name="Alpine Provisions Cedar Sandalwood Hand Soap">
+          <div class="product-image"><img src="images/soap.jpg" alt="Amber hand soap bottle"></div>
+          <h3>Alpine Provisions | Cedar +<br>Sandalwood Hand Soap</h3>
+          <p class="price">Rp99.900</p><p class="old-price">Rp259.900</p>
+        </article>
+        <article class="product-card" data-name="Womens Classic Sole Low Back Wool Slippers">
+          <div class="product-image"><img src="images/slippers.jpg" alt="Wool slippers"></div>
+          <h3>Women's Classic Sole Low Back<br>Wool Slippers</h3>
+          <p class="price">Rp79.900</p><p class="old-price">Rp159.900</p>
+        </article>
+        <article class="product-card" data-name="Large Patterned Hamper Basket">
+          <div class="product-image"><img src="images/basket.jpg" alt="Woven hamper basket"></div>
+          <h3>Large Patterned Hamper Basket</h3>
+          <p class="price">Rp199.900</p><p class="old-price">Rp329.900</p>
+        </article>
+        <article class="product-card" data-name="Meliora Eco Laundry Powder">
+          <div class="product-image"><img src="images/laundry.jpg" alt="Eco laundry powder pouch"></div>
+          <h3>Meliora | Eco Laundry Powder</h3>
+          <p class="price">Rp159.000</p><p class="old-price">Rp259.000</p>
+        </article>
+      </div>
+      <p class="no-results" id="noResults" hidden>No products found.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+  <button id="dark">dark mode</button>
+</body>
+</html>
